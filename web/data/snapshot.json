@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:32:48.856687Z",
+  "generated_at": "2026-11-29T08:05:22.750263Z",
   "window": 180,
   "categories": [
     {
@@ -22238,8 +22238,8 @@
     },
     {
       "id": "metals",
-      "ok": false,
-      "error": "ConnectTimeout: "
+      "ok": true,
+      "error": null
     }
   ]
 }
