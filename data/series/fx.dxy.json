@@ -3706,5 +3706,14 @@
     "status": "confirmed",
     "source": "fx",
     "revision_of": "2026-11-27T09:13:47.455346Z"
+  },
+  {
+    "series_id": "fx.dxy",
+    "observed_at": "2026-11-30T00:00:00Z",
+    "as_of": "2026-11-30T09:13:11.027248Z",
+    "value": 104.19999694824219,
+    "status": "confirmed",
+    "source": "fx",
+    "revision_of": null
   }
 ]

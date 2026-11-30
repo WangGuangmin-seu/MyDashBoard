@@ -1285,5 +1285,14 @@
     "status": "confirmed",
     "source": "metals",
     "revision_of": null
+  },
+  {
+    "series_id": "metals.aluminum.inventory",
+    "observed_at": "2026-11-30T00:00:00Z",
+    "as_of": "2026-11-30T09:13:11.027248Z",
+    "value": 27100.0,
+    "status": "confirmed",
+    "source": "metals",
+    "revision_of": null
   }
 ]
