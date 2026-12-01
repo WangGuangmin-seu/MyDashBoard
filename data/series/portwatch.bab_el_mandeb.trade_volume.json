@@ -27790,5 +27790,68 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": null
+  },
+  {
+    "series_id": "portwatch.bab_el_mandeb.trade_volume",
+    "observed_at": "2026-11-23T00:00:00Z",
+    "as_of": "2026-12-01T16:48:35.730491Z",
+    "value": 452161.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.bab_el_mandeb.trade_volume",
+    "observed_at": "2026-11-24T00:00:00Z",
+    "as_of": "2026-12-01T16:48:35.730491Z",
+    "value": 278289.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.bab_el_mandeb.trade_volume",
+    "observed_at": "2026-11-25T00:00:00Z",
+    "as_of": "2026-12-01T16:48:35.730491Z",
+    "value": 512026.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.bab_el_mandeb.trade_volume",
+    "observed_at": "2026-11-26T00:00:00Z",
+    "as_of": "2026-12-01T16:48:35.730491Z",
+    "value": 251674.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.bab_el_mandeb.trade_volume",
+    "observed_at": "2026-11-27T00:00:00Z",
+    "as_of": "2026-12-01T16:48:35.730491Z",
+    "value": 155757.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.bab_el_mandeb.trade_volume",
+    "observed_at": "2026-11-28T00:00:00Z",
+    "as_of": "2026-12-01T16:48:35.730491Z",
+    "value": 310512.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.bab_el_mandeb.trade_volume",
+    "observed_at": "2026-11-29T00:00:00Z",
+    "as_of": "2026-12-01T16:48:35.730491Z",
+    "value": 139479.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
   }
 ]
