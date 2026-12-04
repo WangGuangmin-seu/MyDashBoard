@@ -4291,5 +4291,32 @@
     "status": "confirmed",
     "source": "treasury",
     "revision_of": null
+  },
+  {
+    "series_id": "treasury.yield.10y",
+    "observed_at": "2026-12-01T00:00:00Z",
+    "as_of": "2026-12-04T01:34:31.126112Z",
+    "value": 5.06,
+    "status": "confirmed",
+    "source": "treasury",
+    "revision_of": null
+  },
+  {
+    "series_id": "treasury.yield.10y",
+    "observed_at": "2026-12-02T00:00:00Z",
+    "as_of": "2026-12-04T01:34:31.126112Z",
+    "value": 5.07,
+    "status": "confirmed",
+    "source": "treasury",
+    "revision_of": null
+  },
+  {
+    "series_id": "treasury.yield.10y",
+    "observed_at": "2026-12-03T00:00:00Z",
+    "as_of": "2026-12-04T01:34:31.126112Z",
+    "value": 5.08,
+    "status": "confirmed",
+    "source": "treasury",
+    "revision_of": null
   }
 ]
