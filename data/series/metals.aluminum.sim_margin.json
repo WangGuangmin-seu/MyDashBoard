@@ -9691,5 +9691,14 @@
     "status": "confirmed",
     "source": "metals",
     "revision_of": null
+  },
+  {
+    "series_id": "metals.aluminum.sim_margin",
+    "observed_at": "2026-12-07T00:00:00Z",
+    "as_of": "2026-12-07T09:11:27.206161Z",
+    "value": 4519.400128965519,
+    "status": "confirmed",
+    "source": "metals",
+    "revision_of": null
   }
 ]
