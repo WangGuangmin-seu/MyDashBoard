@@ -26800,5 +26800,68 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.transits",
+    "observed_at": "2026-11-30T00:00:00Z",
+    "as_of": "2026-12-09T12:08:18.789408Z",
+    "value": 20.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.transits",
+    "observed_at": "2026-12-01T00:00:00Z",
+    "as_of": "2026-12-09T12:08:18.789408Z",
+    "value": 10.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.transits",
+    "observed_at": "2026-12-02T00:00:00Z",
+    "as_of": "2026-12-09T12:08:18.789408Z",
+    "value": 15.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.transits",
+    "observed_at": "2026-12-03T00:00:00Z",
+    "as_of": "2026-12-09T12:08:18.789408Z",
+    "value": 21.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.transits",
+    "observed_at": "2026-12-04T00:00:00Z",
+    "as_of": "2026-12-09T12:08:18.789408Z",
+    "value": 18.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.transits",
+    "observed_at": "2026-12-05T00:00:00Z",
+    "as_of": "2026-12-09T12:08:18.789408Z",
+    "value": 18.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.transits",
+    "observed_at": "2026-12-06T00:00:00Z",
+    "as_of": "2026-12-09T12:08:18.789408Z",
+    "value": 14.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
   }
 ]

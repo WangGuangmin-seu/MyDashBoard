@@ -754,5 +754,14 @@
     "status": "confirmed",
     "source": "ctfi",
     "revision_of": null
+  },
+  {
+    "series_id": "ctfi.composite",
+    "observed_at": "2026-12-09T00:00:00Z",
+    "as_of": "2026-12-09T12:08:18.789408Z",
+    "value": 12117.35,
+    "status": "confirmed",
+    "source": "ctfi",
+    "revision_of": null
   }
 ]
