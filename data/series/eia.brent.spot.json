@@ -5308,5 +5308,50 @@
     "status": "confirmed",
     "source": "eia",
     "revision_of": null
+  },
+  {
+    "series_id": "eia.brent.spot",
+    "observed_at": "2026-12-02T00:00:00Z",
+    "as_of": "2026-12-10T14:54:56.023828Z",
+    "value": 101.81,
+    "status": "confirmed",
+    "source": "eia",
+    "revision_of": null
+  },
+  {
+    "series_id": "eia.brent.spot",
+    "observed_at": "2026-12-03T00:00:00Z",
+    "as_of": "2026-12-10T14:54:56.023828Z",
+    "value": 99.52,
+    "status": "confirmed",
+    "source": "eia",
+    "revision_of": null
+  },
+  {
+    "series_id": "eia.brent.spot",
+    "observed_at": "2026-12-04T00:00:00Z",
+    "as_of": "2026-12-10T14:54:56.023828Z",
+    "value": 96.89,
+    "status": "confirmed",
+    "source": "eia",
+    "revision_of": null
+  },
+  {
+    "series_id": "eia.brent.spot",
+    "observed_at": "2026-12-07T00:00:00Z",
+    "as_of": "2026-12-10T14:54:56.023828Z",
+    "value": 95.19,
+    "status": "confirmed",
+    "source": "eia",
+    "revision_of": null
+  },
+  {
+    "series_id": "eia.brent.spot",
+    "observed_at": "2026-12-08T00:00:00Z",
+    "as_of": "2026-12-10T14:54:56.023828Z",
+    "value": 101.36,
+    "status": "confirmed",
+    "source": "eia",
+    "revision_of": null
   }
 ]
