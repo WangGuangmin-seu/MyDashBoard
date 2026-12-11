@@ -1258,5 +1258,14 @@
     "status": "confirmed",
     "source": "treasury",
     "revision_of": null
+  },
+  {
+    "series_id": "treasury.mts.receipts",
+    "observed_at": "2026-11-30T00:00:00Z",
+    "as_of": "2026-12-11T15:55:25.162082Z",
+    "value": 693.1011874028901,
+    "status": "confirmed",
+    "source": "treasury",
+    "revision_of": null
   }
 ]
