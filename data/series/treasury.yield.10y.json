@@ -4372,5 +4372,14 @@
     "status": "confirmed",
     "source": "treasury",
     "revision_of": null
+  },
+  {
+    "series_id": "treasury.yield.10y",
+    "observed_at": "2026-12-14T00:00:00Z",
+    "as_of": "2026-12-15T19:54:13.005019Z",
+    "value": 4.86,
+    "status": "confirmed",
+    "source": "treasury",
+    "revision_of": null
   }
 ]
