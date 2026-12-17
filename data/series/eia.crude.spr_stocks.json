@@ -20752,5 +20752,14 @@
     "status": "confirmed",
     "source": "eia",
     "revision_of": null
+  },
+  {
+    "series_id": "eia.crude.spr_stocks",
+    "observed_at": "2026-12-11T00:00:00Z",
+    "as_of": "2026-12-17T06:45:01.794418Z",
+    "value": 263108.0,
+    "status": "confirmed",
+    "source": "eia",
+    "revision_of": null
   }
 ]

@@ -3907,9 +3907,36 @@
   },
   {
     "series_id": "fx.dxy",
+    "observed_at": "2026-12-15T00:00:00Z",
+    "as_of": "2026-12-17T06:45:01.794418Z",
+    "value": 105.72000122070312,
+    "status": "confirmed",
+    "source": "fx",
+    "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "fx.dxy",
     "observed_at": "2026-12-16T00:00:00Z",
     "as_of": "2026-12-16T11:58:09.629069Z",
     "value": 106.32499694824219,
+    "status": "confirmed",
+    "source": "fx",
+    "revision_of": null
+  },
+  {
+    "series_id": "fx.dxy",
+    "observed_at": "2026-12-16T00:00:00Z",
+    "as_of": "2026-12-17T06:45:01.794418Z",
+    "value": 106.62000274658203,
+    "status": "confirmed",
+    "source": "fx",
+    "revision_of": "2026-12-16T11:58:09.629069Z"
+  },
+  {
+    "series_id": "fx.dxy",
+    "observed_at": "2026-12-17T00:00:00Z",
+    "as_of": "2026-12-17T06:45:01.794418Z",
+    "value": 106.48999786376953,
     "status": "confirmed",
     "source": "fx",
     "revision_of": null
