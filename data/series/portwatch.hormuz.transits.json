@@ -68452,5 +68452,68 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.transits",
+    "observed_at": "2026-12-14T00:00:00Z",
+    "as_of": "2026-12-23T06:43:22.201306Z",
+    "value": 5.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.transits",
+    "observed_at": "2026-12-15T00:00:00Z",
+    "as_of": "2026-12-23T06:43:22.201306Z",
+    "value": 1.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.transits",
+    "observed_at": "2026-12-16T00:00:00Z",
+    "as_of": "2026-12-23T06:43:22.201306Z",
+    "value": 2.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.transits",
+    "observed_at": "2026-12-17T00:00:00Z",
+    "as_of": "2026-12-23T06:43:22.201306Z",
+    "value": 7.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.transits",
+    "observed_at": "2026-12-18T00:00:00Z",
+    "as_of": "2026-12-23T06:43:22.201306Z",
+    "value": 2.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.transits",
+    "observed_at": "2026-12-19T00:00:00Z",
+    "as_of": "2026-12-23T06:43:22.201306Z",
+    "value": 6.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.transits",
+    "observed_at": "2026-12-20T00:00:00Z",
+    "as_of": "2026-12-23T06:43:22.201306Z",
+    "value": 3.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
   }
 ]

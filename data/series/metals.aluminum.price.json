@@ -5308,5 +5308,14 @@
     "status": "confirmed",
     "source": "metals",
     "revision_of": null
+  },
+  {
+    "series_id": "metals.aluminum.price",
+    "observed_at": "2026-12-22T00:00:00Z",
+    "as_of": "2026-12-23T06:43:22.201306Z",
+    "value": 19200.0,
+    "status": "confirmed",
+    "source": "metals",
+    "revision_of": null
   }
 ]
