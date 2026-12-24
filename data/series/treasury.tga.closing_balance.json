@@ -10546,5 +10546,14 @@
     "status": "confirmed",
     "source": "treasury",
     "revision_of": null
+  },
+  {
+    "series_id": "treasury.tga.closing_balance",
+    "observed_at": "2026-12-22T00:00:00Z",
+    "as_of": "2026-12-24T06:53:17.087778Z",
+    "value": 905.768,
+    "status": "confirmed",
+    "source": "treasury",
+    "revision_of": null
   }
 ]
