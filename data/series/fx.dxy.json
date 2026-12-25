@@ -4030,5 +4030,14 @@
     "status": "confirmed",
     "source": "fx",
     "revision_of": null
+  },
+  {
+    "series_id": "fx.dxy",
+    "observed_at": "2026-12-24T00:00:00Z",
+    "as_of": "2026-12-25T07:11:49.726345Z",
+    "value": 106.05999755859375,
+    "status": "confirmed",
+    "source": "fx",
+    "revision_of": "2026-12-24T06:53:17.087778Z"
   }
 ]
