@@ -1990,6 +1990,15 @@
   },
   {
     "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2019-07-24T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1236319.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
     "observed_at": "2019-07-25T00:00:00Z",
     "as_of": "2026-08-01T16:45:04.218422Z",
     "value": 550820.0,
@@ -6454,6 +6463,15 @@
   },
   {
     "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2020-11-01T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1355211.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
     "observed_at": "2020-11-02T00:00:00Z",
     "as_of": "2026-08-01T16:45:04.218422Z",
     "value": 391066.0,
@@ -8089,6 +8107,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2021-04-19T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1061119.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.cape_of_good_hope.trade_volume",
@@ -20206,6 +20233,15 @@
   },
   {
     "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2024-12-01T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 797815.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
     "observed_at": "2024-12-02T00:00:00Z",
     "as_of": "2026-08-01T16:45:04.218422Z",
     "value": 1254352.0,
@@ -20365,6 +20401,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2024-12-07T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1231396.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.cape_of_good_hope.trade_volume",
@@ -22849,6 +22894,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2025-08-28T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1283490.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.cape_of_good_hope.trade_volume",
@@ -27283,6 +27337,69 @@
     "observed_at": "2026-12-20T00:00:00Z",
     "as_of": "2026-12-23T06:43:22.201306Z",
     "value": 559567.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2026-12-21T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1138100.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2026-12-22T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 867233.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2026-12-23T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 654445.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2026-12-24T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 643044.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2026-12-25T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 739948.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2026-12-26T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1480627.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.cape_of_good_hope.trade_volume",
+    "observed_at": "2026-12-27T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 813980.0,
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": null

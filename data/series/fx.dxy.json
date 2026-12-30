@@ -4066,5 +4066,23 @@
     "status": "confirmed",
     "source": "fx",
     "revision_of": null
+  },
+  {
+    "series_id": "fx.dxy",
+    "observed_at": "2026-12-29T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 106.80999755859375,
+    "status": "confirmed",
+    "source": "fx",
+    "revision_of": "2026-12-29T07:48:00.079840Z"
+  },
+  {
+    "series_id": "fx.dxy",
+    "observed_at": "2026-12-30T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 106.79199981689453,
+    "status": "confirmed",
+    "source": "fx",
+    "revision_of": null
   }
 ]

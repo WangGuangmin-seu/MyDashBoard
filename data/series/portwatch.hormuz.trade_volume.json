@@ -874,6 +874,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2019-02-10T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 2259445.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2019-02-11T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 2063782.0,
@@ -3682,6 +3691,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2019-06-16T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 5078620.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2019-06-17T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 4316161.0,
@@ -4348,6 +4366,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2019-07-12T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 4203435.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2019-07-13T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 2700554.0,
@@ -4915,6 +4942,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2019-08-03T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 4148660.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2019-08-04T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 2741094.0,
@@ -5020,6 +5056,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2019-08-04T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3147066.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -5794,6 +5839,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2019-09-05T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3488865.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -6721,6 +6775,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2019-10-12T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 2631074.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -9550,6 +9613,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2020-02-16T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1683345.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2020-02-17T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 4058532.0,
@@ -10141,6 +10213,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2020-03-11T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1699943.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -12589,6 +12670,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2020-06-27T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 2219216.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -18226,6 +18316,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2021-03-13T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 2158766.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2021-03-14T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 2533930.0,
@@ -18898,6 +18997,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2021-04-09T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 4056819.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -19861,6 +19969,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2021-05-21T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 4490508.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -21715,6 +21832,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2021-08-15T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3838277.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -23848,6 +23974,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2021-11-18T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 2352286.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -27226,6 +27361,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2022-04-22T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 4085748.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2022-04-23T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 5132535.0,
@@ -28900,6 +29044,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2022-07-02T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 4646451.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2022-07-03T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 5874659.0,
@@ -29068,6 +29221,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2022-07-06T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3131448.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -30709,6 +30871,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2022-09-09T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 4098807.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2022-09-10T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 3638040.0,
@@ -31858,6 +32029,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2022-10-23T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 2980475.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -34723,6 +34903,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2023-02-28T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 4428853.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2023-03-01T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 3725615.0,
@@ -35017,6 +35206,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2023-03-10T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 2790592.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -37792,6 +37990,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2023-06-28T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3658369.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2023-06-29T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 5019094.0,
@@ -40105,6 +40312,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2023-09-25T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 4613233.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2023-09-26T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 2935548.0,
@@ -41905,6 +42121,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2023-12-08T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 2189832.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2023-12-09T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 2758394.0,
@@ -42730,6 +42955,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2024-01-11T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3854936.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -45406,6 +45640,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2024-04-04T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3412231.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2024-04-05T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 3263543.0,
@@ -46573,6 +46816,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2024-04-26T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3801167.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -52723,6 +52975,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2024-10-04T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3996780.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2024-10-05T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 4041547.0,
@@ -52927,6 +53188,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2024-10-09T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3958162.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -58312,6 +58582,15 @@
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2025-05-28T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3530127.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
     "observed_at": "2025-05-29T00:00:00Z",
     "as_of": "2026-07-31T12:25:29.282835Z",
     "value": 5995449.0,
@@ -60802,6 +61081,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2025-09-03T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 3180895.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -63484,6 +63772,15 @@
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": "2026-12-15T19:54:13.005019Z"
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2025-12-22T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 1375593.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": "2026-12-23T06:43:22.201306Z"
   },
   {
     "series_id": "portwatch.hormuz.trade_volume",
@@ -69223,6 +69520,69 @@
     "observed_at": "2026-12-20T00:00:00Z",
     "as_of": "2026-12-23T06:43:22.201306Z",
     "value": 352690.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2026-12-21T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 72380.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2026-12-22T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 35668.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2026-12-23T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 72568.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2026-12-24T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 75593.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2026-12-25T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 130312.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2026-12-26T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 70834.0,
+    "status": "confirmed",
+    "source": "portwatch",
+    "revision_of": null
+  },
+  {
+    "series_id": "portwatch.hormuz.trade_volume",
+    "observed_at": "2026-12-27T00:00:00Z",
+    "as_of": "2026-12-30T07:28:21.447719Z",
+    "value": 74276.0,
     "status": "confirmed",
     "source": "portwatch",
     "revision_of": null
