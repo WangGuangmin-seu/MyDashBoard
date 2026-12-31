@@ -5443,5 +5443,32 @@
     "status": "confirmed",
     "source": "eia",
     "revision_of": null
+  },
+  {
+    "series_id": "eia.brent.spot",
+    "observed_at": "2026-12-23T00:00:00Z",
+    "as_of": "2026-12-31T07:32:12.108832Z",
+    "value": 90.23,
+    "status": "confirmed",
+    "source": "eia",
+    "revision_of": null
+  },
+  {
+    "series_id": "eia.brent.spot",
+    "observed_at": "2026-12-24T00:00:00Z",
+    "as_of": "2026-12-31T07:32:12.108832Z",
+    "value": 90.11,
+    "status": "confirmed",
+    "source": "eia",
+    "revision_of": null
+  },
+  {
+    "series_id": "eia.brent.spot",
+    "observed_at": "2026-12-29T00:00:00Z",
+    "as_of": "2026-12-31T07:32:12.108832Z",
+    "value": 88.09,
+    "status": "confirmed",
+    "source": "eia",
+    "revision_of": null
   }
 ]
