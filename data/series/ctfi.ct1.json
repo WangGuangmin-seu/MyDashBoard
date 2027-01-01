@@ -898,5 +898,14 @@
     "status": "confirmed",
     "source": "ctfi",
     "revision_of": null
+  },
+  {
+    "series_id": "ctfi.ct1",
+    "observed_at": "2026-12-31T00:00:00Z",
+    "as_of": "2027-01-01T07:45:18.035086Z",
+    "value": 776.67,
+    "status": "confirmed",
+    "source": "ctfi",
+    "revision_of": null
   }
 ]

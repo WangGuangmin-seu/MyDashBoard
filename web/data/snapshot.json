@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:32:12.108832Z",
+  "generated_at": "2027-01-01T07:45:18.035086Z",
   "window": 180,
   "categories": [
     {
@@ -3357,10 +3357,10 @@
         "status": "confirmed"
       },
       "health": {
-        "ok": true,
-        "stale": false,
+        "ok": false,
+        "stale": true,
         "last_observed_at": "2026-12-18T00:00:00Z",
-        "reason": null
+        "reason": "data stale — collection may be broken"
       }
     },
     {
@@ -4470,10 +4470,10 @@
         "status": "confirmed"
       },
       "health": {
-        "ok": true,
-        "stale": false,
+        "ok": false,
+        "stale": true,
         "last_observed_at": "2026-12-18T00:00:00Z",
-        "reason": null
+        "reason": "data stale — collection may be broken"
       }
     },
     {
@@ -7791,15 +7791,15 @@
         },
         {
           "observed_at": "2026-12-31T00:00:00Z",
-          "as_of": "2026-12-31T07:32:12.108832Z",
-          "value": 107.0530014038086,
+          "as_of": "2027-01-01T07:45:18.035086Z",
+          "value": 107.44000244140625,
           "status": "confirmed"
         }
       ],
       "latest": {
         "observed_at": "2026-12-31T00:00:00Z",
-        "as_of": "2026-12-31T07:32:12.108832Z",
-        "value": 107.0530014038086,
+        "as_of": "2027-01-01T07:45:18.035086Z",
+        "value": 107.44000244140625,
         "status": "confirmed"
       },
       "previous": {
@@ -8427,24 +8427,30 @@
           "as_of": "2026-12-31T07:32:12.108832Z",
           "value": 10535.98,
           "status": "confirmed"
+        },
+        {
+          "observed_at": "2026-12-31T00:00:00Z",
+          "as_of": "2027-01-01T07:45:18.035086Z",
+          "value": 10734.59,
+          "status": "confirmed"
         }
       ],
       "latest": {
+        "observed_at": "2026-12-31T00:00:00Z",
+        "as_of": "2027-01-01T07:45:18.035086Z",
+        "value": 10734.59,
+        "status": "confirmed"
+      },
+      "previous": {
         "observed_at": "2026-12-30T00:00:00Z",
         "as_of": "2026-12-31T07:32:12.108832Z",
         "value": 10535.98,
         "status": "confirmed"
       },
-      "previous": {
-        "observed_at": "2026-12-29T00:00:00Z",
-        "as_of": "2026-12-30T07:28:21.447719Z",
-        "value": 9939.34,
-        "status": "confirmed"
-      },
       "health": {
         "ok": true,
         "stale": false,
-        "last_observed_at": "2026-12-30T00:00:00Z",
+        "last_observed_at": "2026-12-31T00:00:00Z",
         "reason": null
       }
     },
@@ -9060,24 +9066,30 @@
           "as_of": "2026-12-31T07:32:12.108832Z",
           "value": 763.6,
           "status": "confirmed"
+        },
+        {
+          "observed_at": "2026-12-31T00:00:00Z",
+          "as_of": "2027-01-01T07:45:18.035086Z",
+          "value": 776.67,
+          "status": "confirmed"
         }
       ],
       "latest": {
+        "observed_at": "2026-12-31T00:00:00Z",
+        "as_of": "2027-01-01T07:45:18.035086Z",
+        "value": 776.67,
+        "status": "confirmed"
+      },
+      "previous": {
         "observed_at": "2026-12-30T00:00:00Z",
         "as_of": "2026-12-31T07:32:12.108832Z",
         "value": 763.6,
         "status": "confirmed"
       },
-      "previous": {
-        "observed_at": "2026-12-29T00:00:00Z",
-        "as_of": "2026-12-30T07:28:21.447719Z",
-        "value": 743.5,
-        "status": "confirmed"
-      },
       "health": {
         "ok": true,
         "stale": false,
-        "last_observed_at": "2026-12-30T00:00:00Z",
+        "last_observed_at": "2026-12-31T00:00:00Z",
         "reason": null
       }
     },
@@ -9693,24 +9705,30 @@
           "as_of": "2026-12-31T07:32:12.108832Z",
           "value": 805151.0,
           "status": "confirmed"
+        },
+        {
+          "observed_at": "2026-12-31T00:00:00Z",
+          "as_of": "2027-01-01T07:45:18.035086Z",
+          "value": 820025.0,
+          "status": "confirmed"
         }
       ],
       "latest": {
+        "observed_at": "2026-12-31T00:00:00Z",
+        "as_of": "2027-01-01T07:45:18.035086Z",
+        "value": 820025.0,
+        "status": "confirmed"
+      },
+      "previous": {
         "observed_at": "2026-12-30T00:00:00Z",
         "as_of": "2026-12-31T07:32:12.108832Z",
         "value": 805151.0,
         "status": "confirmed"
       },
-      "previous": {
-        "observed_at": "2026-12-29T00:00:00Z",
-        "as_of": "2026-12-30T07:28:21.447719Z",
-        "value": 782699.0,
-        "status": "confirmed"
-      },
       "health": {
         "ok": true,
         "stale": false,
-        "last_observed_at": "2026-12-30T00:00:00Z",
+        "last_observed_at": "2026-12-31T00:00:00Z",
         "reason": null
       }
     },
@@ -10326,24 +10344,30 @@
           "as_of": "2026-12-31T07:32:12.108832Z",
           "value": 333.0,
           "status": "confirmed"
+        },
+        {
+          "observed_at": "2026-12-31T00:00:00Z",
+          "as_of": "2027-01-01T07:45:18.035086Z",
+          "value": 340.87,
+          "status": "confirmed"
         }
       ],
       "latest": {
+        "observed_at": "2026-12-31T00:00:00Z",
+        "as_of": "2027-01-01T07:45:18.035086Z",
+        "value": 340.87,
+        "status": "confirmed"
+      },
+      "previous": {
         "observed_at": "2026-12-30T00:00:00Z",
         "as_of": "2026-12-31T07:32:12.108832Z",
         "value": 333.0,
         "status": "confirmed"
       },
-      "previous": {
-        "observed_at": "2026-12-29T00:00:00Z",
-        "as_of": "2026-12-30T07:28:21.447719Z",
-        "value": 286.43,
-        "status": "confirmed"
-      },
       "health": {
         "ok": true,
         "stale": false,
-        "last_observed_at": "2026-12-30T00:00:00Z",
+        "last_observed_at": "2026-12-31T00:00:00Z",
         "reason": null
       }
     },
@@ -10360,12 +10384,6 @@
       },
       "category": "aluminum",
       "points": [
-        {
-          "observed_at": "2026-04-09T00:00:00Z",
-          "as_of": "2026-08-08T14:10:57.867067Z",
-          "value": 24540.0,
-          "status": "confirmed"
-        },
         {
           "observed_at": "2026-04-10T00:00:00Z",
           "as_of": "2026-08-08T14:10:57.867067Z",
@@ -11439,24 +11457,30 @@
           "as_of": "2026-12-31T07:32:12.108832Z",
           "value": 17625.0,
           "status": "confirmed"
+        },
+        {
+          "observed_at": "2026-12-31T00:00:00Z",
+          "as_of": "2027-01-01T07:45:18.035086Z",
+          "value": 18075.0,
+          "status": "confirmed"
         }
       ],
       "latest": {
+        "observed_at": "2026-12-31T00:00:00Z",
+        "as_of": "2027-01-01T07:45:18.035086Z",
+        "value": 18075.0,
+        "status": "confirmed"
+      },
+      "previous": {
         "observed_at": "2026-12-30T00:00:00Z",
         "as_of": "2026-12-31T07:32:12.108832Z",
         "value": 17625.0,
         "status": "confirmed"
       },
-      "previous": {
-        "observed_at": "2026-12-29T00:00:00Z",
-        "as_of": "2026-12-30T07:28:21.447719Z",
-        "value": 17870.0,
-        "status": "confirmed"
-      },
       "health": {
         "ok": true,
         "stale": false,
-        "last_observed_at": "2026-12-30T00:00:00Z",
+        "last_observed_at": "2026-12-31T00:00:00Z",
         "reason": null
       }
     },
@@ -11473,12 +11497,6 @@
       },
       "category": "aluminum",
       "points": [
-        {
-          "observed_at": "2026-04-09T00:00:00Z",
-          "as_of": "2026-08-08T14:10:57.867067Z",
-          "value": 2650.0,
-          "status": "confirmed"
-        },
         {
           "observed_at": "2026-04-10T00:00:00Z",
           "as_of": "2026-08-08T14:10:57.867067Z",
@@ -12552,24 +12570,30 @@
           "as_of": "2026-12-31T07:32:12.108832Z",
           "value": 2629.0,
           "status": "confirmed"
+        },
+        {
+          "observed_at": "2026-12-31T00:00:00Z",
+          "as_of": "2027-01-01T07:45:18.035086Z",
+          "value": 2664.0,
+          "status": "confirmed"
         }
       ],
       "latest": {
+        "observed_at": "2026-12-31T00:00:00Z",
+        "as_of": "2027-01-01T07:45:18.035086Z",
+        "value": 2664.0,
+        "status": "confirmed"
+      },
+      "previous": {
         "observed_at": "2026-12-30T00:00:00Z",
         "as_of": "2026-12-31T07:32:12.108832Z",
         "value": 2629.0,
         "status": "confirmed"
       },
-      "previous": {
-        "observed_at": "2026-12-29T00:00:00Z",
-        "as_of": "2026-12-30T07:28:21.447719Z",
-        "value": 2603.0,
-        "status": "confirmed"
-      },
       "health": {
         "ok": true,
         "stale": false,
-        "last_observed_at": "2026-12-30T00:00:00Z",
+        "last_observed_at": "2026-12-31T00:00:00Z",
         "reason": null
       }
     },
@@ -13621,12 +13645,6 @@
       },
       "category": "aluminum",
       "points": [
-        {
-          "observed_at": "2026-04-09T00:00:00Z",
-          "as_of": "2026-08-28T12:21:28.299036Z",
-          "value": 8831.930128965518,
-          "status": "confirmed"
-        },
         {
           "observed_at": "2026-04-10T00:00:00Z",
           "as_of": "2026-08-28T12:21:28.299036Z",
@@ -14700,24 +14718,30 @@
           "as_of": "2026-12-31T07:32:12.108832Z",
           "value": 1957.4601289655166,
           "status": "confirmed"
+        },
+        {
+          "observed_at": "2026-12-31T00:00:00Z",
+          "as_of": "2027-01-01T07:45:18.035086Z",
+          "value": 2339.9101289655173,
+          "status": "confirmed"
         }
       ],
       "latest": {
+        "observed_at": "2026-12-31T00:00:00Z",
+        "as_of": "2027-01-01T07:45:18.035086Z",
+        "value": 2339.9101289655173,
+        "status": "confirmed"
+      },
+      "previous": {
         "observed_at": "2026-12-30T00:00:00Z",
         "as_of": "2026-12-31T07:32:12.108832Z",
         "value": 1957.4601289655166,
         "status": "confirmed"
       },
-      "previous": {
-        "observed_at": "2026-12-29T00:00:00Z",
-        "as_of": "2026-12-30T07:28:21.447719Z",
-        "value": 2252.640128965517,
-        "status": "confirmed"
-      },
       "health": {
         "ok": true,
         "stale": false,
-        "last_observed_at": "2026-12-30T00:00:00Z",
+        "last_observed_at": "2026-12-31T00:00:00Z",
         "reason": null
       }
     },
@@ -22932,8 +22956,8 @@
     },
     {
       "id": "treasury",
-      "ok": true,
-      "error": null
+      "ok": false,
+      "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
     },
     {
       "id": "eia",

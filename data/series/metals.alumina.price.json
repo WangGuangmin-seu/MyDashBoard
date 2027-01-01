@@ -5371,5 +5371,14 @@
     "status": "confirmed",
     "source": "metals",
     "revision_of": null
+  },
+  {
+    "series_id": "metals.alumina.price",
+    "observed_at": "2026-12-31T00:00:00Z",
+    "as_of": "2027-01-01T07:45:18.035086Z",
+    "value": 2664.0,
+    "status": "confirmed",
+    "source": "metals",
+    "revision_of": null
   }
 ]
